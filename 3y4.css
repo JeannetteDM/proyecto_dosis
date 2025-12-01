@@ -1,0 +1,320 @@
+/*
+*Fuentes, este es un comentario que solo yo veo
+*/
+
+
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Belleza&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+/*
+*Estilos base
+*/
+
+body {
+    background-color: rgb(255, 255, 255);
+    margin-top: 120px 0 0 0;
+    font-family: "Playfair Display", serif;
+}
+
+img {
+    max-width: 100%;
+}
+
+p {
+    color: #e3a89e;
+    font-size: 15px;
+}
+
+section {
+    padding: 30px 0;
+    scroll-margin-top: 120px; 
+}
+
+section h2 {
+    font-size: 40px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+
+/*Clases comunes*/
+
+.texto-blanco {
+    color: white;
+}
+
+
+/*newsletter*/
+
+#newsletter {
+    background-color: rgb(230, 44, 93);
+    height: 500px;
+    width: 500px;
+    border: 2px solid rgb(58, 3, 3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    z-index: 2;
+    left: calc(50% - 250px);
+    top: 700px;
+    display: none; /*el none es para q no aparezca pero quede guardado acá el código*/
+}
+
+/*Header*/
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    background-color: white;
+    height: 120px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header nav {
+    padding-right: 20px;
+}
+
+header nav ul {
+    display: flex;
+    list-style: none;
+}
+
+header nav ul li {
+    margin-left: 20px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: black;
+}
+
+header nav ul li a:hover {
+    color: lawngreen;
+    text-decoration: underline;
+}
+
+header .logo {
+    width: 120px;
+}
+
+
+header button {
+    display: none;
+}
+
+
+@media (max-width: 915px) {
+
+
+    header nav {
+        background-color: antiquewhite;
+        position: absolute;
+        left: 0%;
+        top: 120px;
+        width: 100%;
+    }
+
+    .oculto {
+        display: none;
+    }
+
+    header nav ul {
+        flex-direction: column;
+    }
+
+    header nav ul li {
+        text-align: right;
+        margin-bottom: 30px;
+        padding-right: 30px;
+    }
+
+    header button {
+       background-color: transparent;
+       border: 0;
+       display: block;
+    }
+
+    header button i {
+       font-size: 30px;
+    }
+
+
+}
+
+
+/*Presentación*/
+
+
+#presentacion {
+    background-image: url(img/bordó.jpg);
+    height: 500px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 200%;
+}
+
+#presentacion h1 {
+    color: white;
+    text-align: center;
+    font-size: 30px;
+    position: relative;
+}
+
+#presentacion h1 strong {
+    font-family: "Alex Brush", cursive;
+    font-size: 160px;
+}
+
+#presentacion .cuadrado {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(51, 5, 5);
+    position: absolute;
+    opacity: 0.5;
+
+}
+
+
+
+@media (max-width: 915px) {
+
+    #presentacion h1 {
+        font-size: 28px;
+    }
+
+    #presentacion h1 strong {
+        font-size: 110px;
+    }
+
+}
+
+
+/*Curso*/
+
+#curso h2 {
+    margin: 20px auto; /*Top-bottom 20 px, sin el 0 aplica a los 4, auto para que se centre*/
+    text-align: center;
+    width: 300px;
+    font-size: 30px;
+    color: #e3a89e;
+}
+
+#curso img {
+    width: 250px;
+}
+
+#curso .contenedor-iconos {
+    display: flex;
+    justify-content: space-evenly;
+
+}
+
+
+#curso button {
+    background-color: rgb(43, 30, 5);
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    display: block;
+    margin: 50px auto 0;
+    padding: 10px 0;
+    width: 300px;
+    border-radius: 20px;
+    border: 0;
+    display: none;
+}
+
+
+/*Programa*/
+
+#programa {
+    background-color: rgb(92, 30, 25);
+}
+
+#programa .contenedor-programa {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 0 50px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+#programa .contenedor-programa div {
+    width: 45%;
+    padding: 0 20px;
+}
+
+#programa .contenedor-programa div h3, #programa .contenedor-programa div p {
+    color: rgb(203, 195, 187);
+    text-align: center;
+}
+
+@media (max-width: 915px) {
+
+    #programa .contenedor-programa {
+        display: block;
+    }
+
+    #programa .contenedor-programa div {
+    width: 100%;
+}
+
+}
+
+/*Footer*/
+
+footer {
+    display: flex;
+    padding: 30px 50px;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+footer .social ul{
+    display: flex;
+    list-style: none;
+}
+
+footer .social ul i {
+   font-size: 30px;
+   color: #e3a89e;
+}
+
+footer .social ul a:hover i {
+   opacity: .5;
+}
+
+footer p{
+    text-align: right;
+}
+
+footer .mail{
+    color: rgb(120, 18, 18);
+}
+
+@media (max-width: 760px) {
+
+    footer {
+    display: block;
+}
+
+footer .social ul {
+    padding-left: 0;
+}
+
+footer p {
+    text-align: left;
+}
+
+}
